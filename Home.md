@@ -36,3 +36,7 @@
 | 5 | Exosuit | EXOスーツ | SFでおなじみの強化外骨格。 |
 | 6 | ~ Pending | ~作業待ち | 何かの作業指示をした状態。 |
 | 7 | Waiting for a Duplicant to ~ | 複製人間が ~ するのを待っています | 「複製人間が～するのを待っています」、「複製人間による～作業待ち」と翻訳にゆらぎがあったので統一する |
+| 8 | clean | 清掃 | sweep と clean で用語を分ける |
+| 9 | sweep | 掃除 | sweep と clean で用語を分ける |
+| 10 | Going to XXX | XXX に向かっている |
+| 11 | XXXing | XXX 中 |
