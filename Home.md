@@ -44,6 +44,10 @@
 | 13 | Storage Region | 格納タイプ(暫定) | 格納庫に保存する資源のタイプを決定する機能。もうちょっと良い訳語があればそっちを採用。 |
 | 14 | ambient | 大気中の | |
 | 15 | must be submerged in liquid | 液体の中に沈めないといけません | |
+| 16 | object | 物体 |
+| 17 | substance | 物質 |
+| 18 | material | 素材 |
+
 
 # 翻訳に関する既知の不具合
 
