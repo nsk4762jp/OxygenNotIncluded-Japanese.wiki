@@ -47,6 +47,8 @@
 | 16 | object | 物体 |
 | 17 | substance | 物質 |
 | 18 | material | 素材 |
+| 19 | errand | 作業 |
+| 20 | job | 仕事 |
 
 
 # 翻訳に関する既知の不具合
