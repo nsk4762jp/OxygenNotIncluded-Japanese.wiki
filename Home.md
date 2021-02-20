@@ -49,7 +49,8 @@
 | 18 | material | 素材 |
 | 19 | errand | 作業 |
 | 20 | job | 職業 |
-
+| 21 | emitting | 放出 | 
+| 22 | emptying | 排出 |
 
 # 翻訳に関する既知の不具合
 
