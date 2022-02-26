@@ -58,5 +58,5 @@
 
 # 翻訳に関する既知の不具合
 
-(ホットキー表記のパースバグについて)[https://github.com/nsk4762jp/OxygenNotIncluded-Japanese/issues/244] : ハードコーディングされている箇所があり、そこは翻訳文が適用されない
+[ホットキー表記のパースバグについて](https://github.com/nsk4762jp/OxygenNotIncluded-Japanese/issues/244) : ハードコーディングされている箇所があり、そこは翻訳文が適用されない
 
